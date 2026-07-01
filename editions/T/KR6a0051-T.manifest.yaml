@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6a0051/T/v1
+canonical_location: https://kanripo.org/bkk/KR6a0051/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 梵志計水淨經
+  identifiers:
+    krp: KR6a0051
+    cbeta: T01n0051
+    cbeta_old_id: T01n0051
+    authorityid: CA0001004
+    json_key: T0051
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T01/T01n0051.xml
+    old_id: T01n0051
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6a0051_000-T.yaml, hash: 'sha256:734d9fb6d9d2b63d439866bd90c2cbd7750edc718c76bbd64ae88d4baaa5ed81'}
+  - {seq: 1, filename: KR6a0051_001-T.yaml, hash: 'sha256:ca404beed4117aa774219a36c52c6b96ace74c2e4f9b82181d83167121a86d2e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6a0051_000-T.markers.yaml, hash: 'sha256:52dc63e5138567a144412b7de5d198240671b7b67d9db77796f161ad862ec4de'}
+  - {seq: 1, role: markers, filename: assets/KR6a0051_001-T.markers.yaml, hash: 'sha256:80a7d793fefcfe3457ecbbe4f6c6a7f25f265afe5f9b675486039490316df377'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6a0051_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 798
+  label: 佛說梵志計水淨經
+  type: juan
+  level: 1
+hash: sha256:d40cf50f78e8f601a4275015ea2b4d854de645ed59a73d5cf196e0dc55aea76d
