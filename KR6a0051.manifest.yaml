@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6a0051/v1
 canonical_location: https://kanripo.org/bkk/KR6a0051/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 梵志計水淨經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6a0051_000.yaml, hash: 'sha256:734d9fb6d9d2b63d439866bd90c2cbd7750edc718c76bbd64ae88d4baaa5ed81'}
-  - {seq: 1, filename: KR6a0051_001.yaml, hash: 'sha256:ca404beed4117aa774219a36c52c6b96ace74c2e4f9b82181d83167121a86d2e'}
+  - {seq: 1, filename: KR6a0051_001.yaml, hash: 'sha256:e4ad22ed842e9e25cd9204cc040686c5726bff085ebbf9254824c13f46d50d2a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6a0051_000.markers.yaml, hash: 'sha256:3b9ef758f0ea0021918aabbb962b56a2a6e9cb12e1727f0a3f09b23f0de75046'}
-  - {seq: 1, role: markers, filename: assets/KR6a0051_001.markers.yaml, hash: 'sha256:ccab7a00cd698fdc5d651b934c47c8df87348ee1d9cab5d0371c3ed4109d789e'}
+  - {seq: 1, role: markers, filename: assets/KR6a0051_001.markers.yaml, hash: 'sha256:0f3025dcb8a97bb2035eb4ada5763099edcdf56a1390842bc6e20dd6023d0694'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 佛說梵志計水淨經
   type: juan
   level: 1
-hash: sha256:664a2c65f6a372c893e2059cb90b437b0e7ffeeda8e13b18ae5ab381764f68a8
+hash: sha256:4e2265a9124a6ea2b2acc5a4de7e8f4a4277948c20905713701919e6a03eb5b5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
