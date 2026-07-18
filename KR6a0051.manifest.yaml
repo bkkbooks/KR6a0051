@@ -30,7 +30,7 @@ assets:
   - {seq: 0, filename: KR6a0051_000.yaml, hash: 'sha256:734d9fb6d9d2b63d439866bd90c2cbd7750edc718c76bbd64ae88d4baaa5ed81'}
   - {seq: 1, filename: KR6a0051_001.yaml, hash: 'sha256:e4ad22ed842e9e25cd9204cc040686c5726bff085ebbf9254824c13f46d50d2a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6a0051_000.markers.yaml, hash: 'sha256:3b9ef758f0ea0021918aabbb962b56a2a6e9cb12e1727f0a3f09b23f0de75046'}
+  - {seq: 0, role: markers, filename: assets/KR6a0051_000.markers.yaml, hash: 'sha256:361911caf4b426f5015ffe52257753a212b856c0da76e815dbd0d6dba94810cf'}
   - {seq: 1, role: markers, filename: assets/KR6a0051_001.markers.yaml, hash: 'sha256:0f3025dcb8a97bb2035eb4ada5763099edcdf56a1390842bc6e20dd6023d0694'}
 table_of_contents:
 - ref:
@@ -43,7 +43,7 @@ table_of_contents:
   label: 佛說梵志計水淨經
   type: juan
   level: 1
-hash: sha256:4e2265a9124a6ea2b2acc5a4de7e8f4a4277948c20905713701919e6a03eb5b5
+hash: sha256:505d24e908c4616c75043fd76633b900c97ca4f906e1dd90aa0af947f817628c
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
